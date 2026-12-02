@@ -1,0 +1,36 @@
+{
+  "name": "libra-logs",
+  "title": "Libra Logs MCP Server",
+  "description": "Read-only Model Context Protocol server for customer-grouped production log triage and OpenTelemetry (/v1/logs, /v1/traces) search in Claude Code, Cursor, and Codex.",
+  "version": "1.0.0",
+  "homepage": "https://libra.exla.ai/mcp-server-for-logs",
+  "documentationUrl": "https://libra.exla.ai/coding-agent",
+  "repository": {
+    "url": "https://github.com/exla-ai/libra-logs-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://libra.exla.ai/logs/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Scoped read-only Bearer key from https://libra.exla.ai/coding-agent",
+          "is_required": true,
+          "is_secret": true
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "whats_broken",
+      "description": "Returns active customer-grouped production problems with plain-English summaries, affected customer identifiers, and cited log lines."
+    },
+    {
+      "name": "search_logs",
+      "description": "Queries structured production logs across OpenTelemetry, AWS CloudWatch, Heroku Logplex, and Supabase streams."
+    }
+  ]
+}
