@@ -79,6 +79,9 @@ You can also inspect tool schemas and test the MCP handshake interactively using
 - [Sentry Logs Alternative](https://libra.exla.ai/sentry-logs-alternative)
 - [Axiom Alternative](https://libra.exla.ai/axiom-alternative)
 - [Better Stack Alternative](https://libra.exla.ai/better-stack-alternative)
+- [Interactive Log Cost Calculator](https://libra.exla.ai/log-cost-calculator)
+- [Vercel & Next.js Logs Alternative](https://libra.exla.ai/vercel-logs-alternative)
+- [CloudWatch, Heroku & Supabase Log Drains](https://libra.exla.ai/cloudwatch-logs-alternative)
 
 ## License
 
