@@ -1,36 +1,33 @@
 {
-  "name": "libra-logs",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.exla-ai/libra-logs-mcp",
   "title": "Libra Logs MCP Server",
-  "description": "Read-only Model Context Protocol server for customer-grouped production log triage and OpenTelemetry (/v1/logs, /v1/traces) search in Claude Code, Cursor, and Codex.",
+  "description": "Customer-grouped production log triage and OTLP log search for Claude Code, Cursor, and Codex.",
   "version": "1.0.0",
-  "homepage": "https://libra.exla.ai/mcp-server-for-logs",
-  "documentationUrl": "https://libra.exla.ai/coding-agent",
+  "websiteUrl": "https://libra.exla.ai/mcp-server-for-logs",
   "repository": {
     "url": "https://github.com/exla-ai/libra-logs-mcp",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://libra.exla.ai/logs/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "remotes": [
     {
-      "transport_type": "streamable-http",
+      "type": "streamable-http",
       "url": "https://libra.exla.ai/logs/api/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Scoped read-only Bearer key from https://libra.exla.ai/coding-agent",
-          "is_required": true,
-          "is_secret": true
+          "description": "Scoped read-only Bearer API key from https://libra.exla.ai/coding-agent",
+          "isRequired": true,
+          "isSecret": true
         }
       ]
-    }
-  ],
-  "tools": [
-    {
-      "name": "whats_broken",
-      "description": "Returns active customer-grouped production problems with plain-English summaries, affected customer identifiers, and cited log lines."
-    },
-    {
-      "name": "search_logs",
-      "description": "Queries structured production logs across OpenTelemetry, AWS CloudWatch, Heroku Logplex, and Supabase streams."
     }
   ]
 }
