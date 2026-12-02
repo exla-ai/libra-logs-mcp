@@ -1,0 +1,30 @@
+{
+  "name": "libra-logs-mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol (MCP) server and stdio bridge for Libra Logs: customer-grouped production log triage and OpenTelemetry search in Claude Code, Cursor, and Codex.",
+  "type": "module",
+  "bin": {
+    "libra-logs-mcp": "./bin/libra-logs-mcp.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/exla-ai/libra-logs-mcp.git"
+  },
+  "homepage": "https://libra.exla.ai/mcp-server-for-logs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "logs",
+    "opentelemetry",
+    "observability",
+    "claude-code",
+    "cursor",
+    "codex",
+    "libra-logs"
+  ]
+}
