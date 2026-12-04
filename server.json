@@ -3,7 +3,7 @@
   "name": "io.github.exla-ai/libra-logs-mcp",
   "title": "Libra Logs MCP Server",
   "description": "Customer-grouped production log triage and OTLP log search for Claude Code, Cursor, and Codex.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://libra.exla.ai/mcp-server-for-logs",
   "repository": {
     "url": "https://github.com/exla-ai/libra-logs-mcp",

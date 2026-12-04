@@ -1,8 +1,15 @@
 {
   "name": "libra-logs-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Model Context Protocol (MCP) server and stdio bridge for Libra Logs: customer-grouped production log triage and OpenTelemetry search in Claude Code, Cursor, and Codex.",
   "type": "module",
+  "files": [
+    "bin",
+    "server.json",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
   "bin": {
     "libra-logs-mcp": "./bin/libra-logs-mcp.mjs"
   },
