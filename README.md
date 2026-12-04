@@ -1,5 +1,7 @@
 # Libra Logs MCP Server
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/exla-ai/libra-logs-mcp/badges/score.svg)](https://glama.ai/mcp/servers/exla-ai/libra-logs-mcp)
+
 Connect Claude Code, Cursor, OpenAI Codex, or any Model Context Protocol (MCP) client to [Libra Logs](https://libra.exla.ai) with a scoped read-only key.
 
 Instead of dumping thousands of ungrouped JSON lines into an LLM context window, Libra Logs groups production errors and silent HTTP 200 failures by affected customer account and returns plain-English findings backed by rerunnable log lines.
@@ -67,7 +69,7 @@ If your MCP client only speaks `stdio`, run `bin/libra-logs-mcp.mjs` with `LIBRA
 
 ## Inspect & Test Online
 
-You can also inspect tool schemas and test the MCP handshake interactively using the [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [MCP Inspector](https://glama.ai/mcp/inspector).
+Browse the server tools, check its quality score on the [Libra Logs Glama MCP Server page](https://glama.ai/mcp/servers/exla-ai/libra-logs-mcp), and test the server online using [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Documentation & Comparisons
 
